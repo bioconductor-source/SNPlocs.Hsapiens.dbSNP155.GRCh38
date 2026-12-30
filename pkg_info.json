@@ -1,0 +1,8 @@
+{
+  "filename": "SNPlocs.Hsapiens.dbSNP155.GRCh38_0.99.24.tar.gz",
+  "maintainer": "Herv\u00e9 Pag\u00e8s <hpages.on.github@gmail.com>",
+  "package": "SNPlocs.Hsapiens.dbSNP155.GRCh38",
+  "source_ver": "src/contrib/SNPlocs.Hsapiens.dbSNP155.GRCh38_0.99.24.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/SNPlocs.Hsapiens.dbSNP155.GRCh38_0.99.24.tar.gz",
+  "version": "0.99.24"
+}
